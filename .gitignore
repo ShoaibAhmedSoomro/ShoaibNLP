@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+server/public/
+.vercel/
+*.log
+.DS_Store
+# Design-tool working files (mocks, reviews), not part of the app
+.impeccable/

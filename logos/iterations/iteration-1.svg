@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g id="icon">
+    <rect width="512" height="512" rx="112" fill="#111111"/>
+    <line id="slash" x1="112" y1="392" x2="190" y2="196" stroke="#FFFFFF" stroke-width="80" stroke-linecap="round"/>
+    <path id="spark" d="M340 70Q352 164 446 176Q352 188 340 282Q328 188 234 176Q328 164 340 70Z" fill="#FFFFFF"/>
+  </g>
+</svg>
