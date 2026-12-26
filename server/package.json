@@ -9,7 +9,7 @@
     "check": "node providers.check.js && node agent.check.js && node media.check.js"
   },
   "author": "Shoaib Ahmed Soomro",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
     "cors": "^2.8.6",
